@@ -15,6 +15,15 @@
   --color-accent: #2563eb;
   --color-accent-soft: #eff6ff;
   --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --max-allowd-width: 1120px;
+  font-family: var(--font-sans);
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-bg);
 }
 
 /* headr */
@@ -25,11 +34,10 @@ header {
   background-color: rgba(255, 255, 255, 0.92);
   backdrop-filter: blur(8px);
   border-bottom: 1px solid var(--color-border);
-  font-family: var(--font-sans);
 }
 
 header>div {
-  max-width: 1120px;
+  max-width: var(--max-allowd-width);
   margin: 0 auto;
   padding: 0.9rem 1.5rem;
   display: flex;
@@ -91,6 +99,63 @@ nav>ul {
   color: var(--color-accent);
   background-color: var(--color-accent-soft);
   font-weight: 600;
+}
+
+
+
+
+main {
+  width: 100%;
+  max-width: var(--max-allowd-width);
+  margin: 0 auto;
+  padding: 30px 15px 100px;
+  color: var(--color-text);
+  line-height: 1.6;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+main>h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.hero {
+  border-radius: 12px;
+  padding: 50px 30px;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 1rem;
+}
+
+.hero>p {
+  margin: auto;
+  font-size: 1.05rem;
+  color: var(--color-text-muted);
+  max-width: 600px;
+}
+
+.btn-pr {
+  outline: none;
+  border: none;
+  margin-top: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  background-color: var(--color-accent);
+  border-radius: 8px;
+}
+
+.btn-pr>a {
+  color: #ffffff;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.btn-pr:hover {
+  background-color: #1d4ed8;
 }
 
 
