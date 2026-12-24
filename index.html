@@ -5,7 +5,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="icon" href="/images/icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/home.css">
   <title>Home</title>
 </head>
 
@@ -36,201 +40,94 @@
       <a class="btn-pr" href="/order/">browse &amp; order books &rarr;</a>
     </section>
 
-    <br>
-    <section>
+    <section class="featured">
       <h2>Featured Ethiopian Masterworks</h2>
 
-      <table width="100%" cellpadding="8" cellspacing="0">
-        <tr>
-          <td valign="top" width="33%">
-            <article>
-              <h3>Fikir Eske Mekabir</h3>
-              <table>
-                <tr>
-                  <td>
-                    <img src="images/fikir-eske-mekabir.jpg" alt="Cover of Fikir Eske Mekabir" width="100" height="140">
-                  </td>
-                  <td>
-                    <table>
-                      <tr>
-                        <td><strong>Author:</strong></td>
-                        <td>Haddis Alemayehu</td>
-                      </tr>
-                      <tr>
-                        <td><strong>Format:</strong></td>
-                        <td>Book</td>
-                      </tr>
-                      <tr>
-                        <td><strong>Price:</strong></td>
-                        <td>2000 ETB</td>
-                      </tr>
-                    </table>
-                  </td>
-                </tr>
-              </table>
-              <p>A timeless Ethiopian classic<br>exploring deep themes of love,<br>social class, and feudal society.</p>
-              <p><a class="btn-pr" href="/order/">Order This Book</a></p>
-            </article>
-          </td>
+      <div class="books-grid">
+        <article>
+          <h3>Fikir Eske Mekabir</h3>
+          <div>
+            <img src="/images/fikir-eske-mekabir.jpg" alt="Cover of Fikir Eske Mekabir" width="100" height="140">
+            <ul>
+              <li><strong>Author:</strong> Haddis Alemayehu</li>
+              <li><strong>Format:</strong> Book</li>
+              <li><strong>Price:</strong> 2000 ETB</li>
+            </ul>
+          </div>
+          <p>A timeless Ethiopian classic exploring deep themes of love, social class, and feudal society.</p>
+          <a class="btn-se" href="/order/">Order This Book</a>
+        </article>
 
-          <td valign="top" width="33%">
-            <article>
-              <h3>Oromay</h3>
-              <table>
-                <tr>
-                  <td>
-                    <img src="images/oromay.jpg" alt="Cover of Oromay" width="100" height="140">
-                  </td>
-                  <td>
-                    <table>
-                      <tr>
-                        <td><strong>Author:</strong></td>
-                        <td>Bealu Girma</td>
-                      </tr>
-                      <tr>
-                        <td><strong>Format:</strong></td>
-                        <td>Book</td>
-                      </tr>
-                      <tr>
-                        <td><strong>Price:</strong></td>
-                        <td>1200 ETB</td>
-                      </tr>
-                    </table>
-                  </td>
-                </tr>
-              </table>
-              <p>A gripping political novel<br>examining government operations<br>in late imperial Ethiopia.</p>
-              <p><a class="btn-pr" href="/order/">Order This Book</a></p>
-            </article>
-          </td>
+        <article>
+          <h3>Oromay</h3>
+          <div>
+            <img src="/images/oromay.jpg" alt="Cover of Oromay" width="100" height="140">
+            <ul>
+              <li><strong>Author:</strong> Bealu Girma</li>
+              <li><strong>Format:</strong> Book</li>
+              <li><strong>Price:</strong> 1200 ETB</li>
+            </ul>
+          </div>
+          <p>A gripping political novel examining government operations in late imperial Ethiopia.</p>
+          <a class="btn-se" href="/order/">Order This Book</a>
+        </article>
 
-          <td valign="top" width="33%">
-            <article>
-              <h3>Dertogada</h3>
-              <table>
-                <tr>
-                  <td>
-                    <img src="images/dertogada.jpg" alt="Cover of Dertogada" width="100" height="140">
-                  </td>
-                  <td>
-                    <table>
-                      <tr>
-                        <td><strong>Author:</strong></td>
-                        <td>Yismake Worku</td>
-                      </tr>
-                      <tr>
-                        <td><strong>Format:</strong></td>
-                        <td>Digital EPUB</td>
-                      </tr>
-                      <tr>
-                        <td><strong>Price:</strong></td>
-                        <td>1500 ETB</td>
-                      </tr>
-                    </table>
-                  </td>
-                </tr>
-              </table>
-              <p>A contemporary bestseller<br>blending science, mystery,<br>philosophy, and intense drama.</p>
-              <p><a class="btn-pr" href="/order/">Order This Book</a></p>
-            </article>
-          </td>
-        </tr>
+        <article>
+          <h3>Dertogada</h3>
+          <div>
+            <img src="/images/dertogada.jpg" alt="Cover of Dertogada" width="100" height="140">
+            <ul>
+              <li><strong>Author:</strong> Yismake Worku</li>
+              <li><strong>Format:</strong> Digital EPUB</li>
+              <li><strong>Price:</strong> 1500 ETB</li>
+            </ul>
+          </div>
+          <p>A contemporary bestseller blending science, mystery, philosophy, and intense drama.</p>
+          <a class="btn-se" href="/order/">Order This Book</a>
+        </article>
 
-        <tr>
-          <td valign="top" width="33%">
-            <article>
-              <h3>Sememen</h3>
-              <table>
-                <tr>
-                  <td>
-                    <img src="images/sememen.jpg" alt="Cover of Sememen" width="100" height="140">
-                  </td>
-                  <td>
-                    <table>
-                      <tr>
-                        <td><strong>Author:</strong></td>
-                        <td>Sisay Nigusu</td>
-                      </tr>
-                      <tr>
-                        <td><strong>Format:</strong></td>
-                        <td>Book</td>
-                      </tr>
-                      <tr>
-                        <td><strong>Price:</strong></td>
-                        <td>500 ETB</td>
-                      </tr>
-                    </table>
-                  </td>
-                </tr>
-              </table>
-              <p>An emotional modern novel<br>addressing personal identity,<br>migration, and societal shifts.</p>
-              <p><a class="btn-pr" href="/order/">Order This Book</a></p>
-            </article>
-          </td>
+        <article>
+          <h3>Sememen</h3>
+          <div>
+            <img src="/images/sememen.jpg" alt="Cover of Sememen" width="100" height="140">
+            <ul>
+              <li><strong>Author:</strong> Sisay Nigusu</li>
+              <li><strong>Format:</strong> Book</li>
+              <li><strong>Price:</strong> 500 ETB</li>
+            </ul>
+          </div>
+          <p>An emotional modern novel addressing personal identity, migration, and societal shifts.</p>
+          <a class="btn-se" href="/order/">Order This Book</a>
+        </article>
 
-          <td valign="top" width="33%">
-            <article>
-              <h3>Ke-Admas Bashager</h3>
-              <table>
-                <tr>
-                  <td>
-                    <img src="images/ke-admas-bashager.jpg" alt="Cover of Ke-Admas Bashager" width="100" height="140">
-                  </td>
-                  <td>
-                    <table>
-                      <tr>
-                        <td><strong>Author:</strong></td>
-                        <td>Bealu Girma</td>
-                      </tr>
-                      <tr>
-                        <td><strong>Format:</strong></td>
-                        <td>Book</td>
-                      </tr>
-                      <tr>
-                        <td><strong>Price:</strong></td>
-                        <td>1000 ETB</td>
-                      </tr>
-                    </table>
-                  </td>
-                </tr>
-              </table>
-              <p>A brilliant masterpiece<br>by Bealu Girma exploring<br>human life beyond the horizon.</p>
-              <p><a class="btn-pr" href="/order/">Order This Book</a></p>
-            </article>
-          </td>
+        <article>
+          <h3>Ke-Admas Bashager</h3>
+          <div>
+            <img src="/images/ke-admas-bashager.jpg" alt="Cover of Ke-Admas Bashager" width="100" height="140">
+            <ul>
+              <li><strong>Author:</strong> Bealu Girma</li>
+              <li><strong>Format:</strong> Book</li>
+              <li><strong>Price:</strong> 1000 ETB</li>
+            </ul>
+          </div>
+          <p>A brilliant masterpiece by Bealu Girma exploring human life beyond the horizon.</p>
+          <a class="btn-se" href="/order/">Order This Book</a>
+        </article>
 
-          <td valign="top" width="33%">
-            <article>
-              <h3>Lela Sew</h3>
-              <table>
-                <tr>
-                  <td>
-                    <img src="images/lelasewu.jpg" alt="Cover of Lela Sew" width="100" height="140">
-                  </td>
-                  <td>
-                    <table>
-                      <tr>
-                        <td><strong>Author:</strong></td>
-                        <td>Meheret Debebe</td>
-                      </tr>
-                      <tr>
-                        <td><strong>Format:</strong></td>
-                        <td>Book</td>
-                      </tr>
-                      <tr>
-                        <td><strong>Price:</strong></td>
-                        <td>800 ETB</td>
-                      </tr>
-                    </table>
-                  </td>
-                </tr>
-              </table>
-              <p>A psychological drama<br>exploring human behavior,<br>self-discovery, and inner truth.</p>
-              <p><a class="btn-pr" href="/order/">Order This Book</a></p>
-            </article>
-          </td>
-        </tr>
-      </table>
+        <article>
+          <h3>Lela Sew</h3>
+          <div>
+            <img src="/images/lelasewu.jpg" alt="Cover of Lela Sew" width="100" height="140">
+            <ul>
+              <li><strong>Author:</strong> Meheret Debebe</li>
+              <li><strong>Format:</strong> Book</li>
+              <li><strong>Price:</strong> 800 ETB</li>
+            </ul>
+          </div>
+          <p>A psychological drama exploring human behavior, self-discovery, and inner truth.</p>
+          <a class="btn-se" href="/order/">Order This Book</a>
+        </article>
+      </div>
     </section>
   </main>
 
